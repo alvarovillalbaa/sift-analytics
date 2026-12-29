@@ -24,7 +24,7 @@ The corrected invocation uses the compiler's requested `--ignoreConfig` and
 supplies the focused options explicitly. No source or check was disabled.
 Original command outputs, including the first failure and Node's module-type
 warning, remain in the private task receipt; its byte/hash projection is in
-[the verification record](../results/2026/11-09/panel-results.json).
+[the verification record](../../../results/2026/11-09/panel-results.json).
 
 These checks exercise the actual pure reconciliation helper. They do not
 execute React, DuckDB, the agent or a browser, and do not establish newest-
@@ -32,7 +32,7 @@ request ordering for overlapping executions of the same query. Previous
 import/HTTP/browser receipts retain their original sources and were not rerun.
 Provider build and delivery observations, if obtained, are separate evidence.
 
-The [delivery record](../results/2026/11-09/panel-results-delivery.json) records
+The [delivery record](../../../results/2026/11-09/panel-results-delivery.json) records
 the successful Next/TypeScript build and READY production source `cd602ac1`.
 Its canonical alias matches; anonymous HTTP and browser behavior remain unverified.
 

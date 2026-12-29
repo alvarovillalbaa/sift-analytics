@@ -91,3 +91,5 @@ These loopback results preserve the separate hosted/provider/device limits.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
