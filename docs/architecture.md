@@ -98,7 +98,7 @@ preserved; only the unchanged submitting form may close and clear its title.
 Only one manual submission can be active at a time, and component disposal
 prevents an old completion from writing through a later lifetime. Modal,
 inspector, draft and view transitions invalidate reset ownership without newly
-cancelling shared query controllers. See the [form repair](fixes/panel-form-settlement.md).
+cancelling shared query controllers. See the [form repair](fixes/2026/11-09/panel-form-settlement.md).
 
 ## PostgreSQL execution
 

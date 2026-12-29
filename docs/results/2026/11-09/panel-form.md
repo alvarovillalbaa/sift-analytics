@@ -33,4 +33,4 @@ descriptions, counts and digests, not raw originals.
 These checks establish the pure coordinator seam and its narrow types. They do
 not execute React, DuckDB, the agent, an application build or a browser, or prove
 the UI race at runtime. Publication and production observations remain pending
-separately. See the [implementation note](../../../fixes/panel-form-settlement.md).
+separately. See the [implementation note](../../../fixes/2026/11-09/panel-form-settlement.md).
