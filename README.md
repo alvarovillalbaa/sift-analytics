@@ -4,6 +4,28 @@
 > **Project family:** [Web & Creative Apps](https://github.com/alvarovillalbaa#web-and-creative-apps) · **Area:** Analytics
 <!-- project-family:end -->
 
+**Follow a number back to its rows.** Switch aggregations on four synthetic records and inspect the matching SQL.
+
+[Interactive example](docs/launch/index.html) · [Watch 30 seconds](docs/launch/demo.mp4) · [Five workflows](docs/launch/use-cases.md) · [Contribute](CONTRIBUTING.md) · [License](LICENSE)
+
+[![Sift offline example showing monthly revenue](docs/launch/preview.png)](docs/launch/demo.mp4)
+
+### Try the example
+
+Download [index.html](docs/launch/index.html) with **Download raw file** and open it locally. Select **Monthly revenue**, then set **Aggregation** to **Mean**. SUM and AVG describe different business questions. Save the example as JSON to inspect the inputs and result. The film shows this standalone example. No login, installation or API key is required.
+
+The example computes in JavaScript and displays equivalent SQL. The application uses DuckDB.
+
+### Get started
+
+Install the locked dependencies with Node 24+ and npm in a clean checkout. Configure the local session secret as described below before starting the server. Manual analysis works without a model key.
+
+```sh
+npm ci
+```
+
+## Project reference
+
 A conversation with your data. Sift turns questions into reproducible dashboards with movable, resizable panels. Built with **Vercel eve**, Next.js, and browser-local DuckDB.
 
 ## What you can do
